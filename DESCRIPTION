@@ -1,0 +1,30 @@
+Package: publications
+Type: Package
+Title: Bibliometric Analysis of CESAB Publications
+Version: 0.0.0.9000
+Authors@R: c(
+    person(
+        given = "Nicolas",
+        family = "Casajus",
+        role = c("aut", "cre", "cph"),
+        email = "nicolas.casajus@fondationbiodiversite.fr",
+        comment = c(ORCID = "0000-0002-5537-5294")))
+Description: Analyzes CESAB project publications.
+URL: https://github.com/frbcesab/publications
+BugReports: https://github.com/frbcesab/publications/issues
+License: GPL (>= 2)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.1.2
+Imports: 
+    devtools,
+    fairpub,
+    here,
+    pak,
+    readxl,
+    stringi,
+    stringr,
+    zotapi
+Remotes: 
+    frbcesab/fairpub,
+    frbcesab/zotapi
